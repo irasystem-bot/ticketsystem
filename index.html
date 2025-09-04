@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Repair Ticketing System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Repair Ticketing System</h1>
+
+  <form id="ticketForm">
+    <input type="text" name="title" placeholder="Title" required>
+    <input type="text" name="department" placeholder="Department" required>
+    <textarea name="description" placeholder="Description"></textarea>
+    <select name="priority">
+      <option>Low</option>
+      <option selected>Medium</option>
+      <option>High</option>
+    </select>
+    <button type="submit">Create Ticket</button>
+  </form>
+
+  <h2>Tickets</h2>
+  <table border="1" id="ticketsTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Department</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>Created</th>
+        <th>End At</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
